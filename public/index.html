@@ -2,7 +2,7 @@
 <html class="dark" lang="en">
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
     <title>JDB-OS // Juan David Benavides — AI Engineer & Full Stack Developer</title>
     <link rel="icon" type="image/png" href="./images/favicon.png" />
     <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
@@ -59,7 +59,7 @@
     </script>
     <link rel="stylesheet" href="./css/styles.css" />
 </head>
-<body class="text-on-background bg-background h-screen w-screen overflow-hidden font-body-base antialiased relative flex flex-col">
+<body class="text-on-background bg-background h-[100dvh] w-screen overflow-hidden font-body-base antialiased relative flex flex-col">
 
     <!-- Base layer grid + scanlines -->
     <div class="fixed inset-0 bg-grid-pattern bg-[length:32px_32px] pointer-events-none z-0"></div>
@@ -99,9 +99,21 @@
             <div class="px-6 mb-8 text-primary-fixed-dim border-b border-outline-variant pb-4">
                 <div class="font-headline-md text-headline-md text-primary-container mb-2 drop-shadow-[0_0_4px_rgba(var(--accent-rgb),0.4)]">JDB-OS v2.0</div>
                 <div class="font-label-sm text-label-sm uppercase opacity-70" data-key="ui_status_line"></div>
-                <div class="mt-4 relative w-24 h-24 border border-secondary-fixed-dim clip-corner flex items-center justify-center overflow-hidden">
-                    <img alt="Juan David Benavides" class="w-full h-full object-cover" src="./images/Foto.jpg" />
-                    <div class="absolute inset-0 bg-secondary-fixed-dim/10 pointer-events-none"></div>
+                <div class="mt-4 flex flex-wrap items-center gap-3">
+                    <div class="relative w-24 h-24 shrink-0 border border-secondary-fixed-dim clip-corner flex items-center justify-center overflow-hidden">
+                        <img alt="Juan David Benavides" class="w-full h-full object-cover" src="./images/Foto.jpg" />
+                        <div class="absolute inset-0 bg-secondary-fixed-dim/10 pointer-events-none"></div>
+                    </div>
+                    <div class="flex flex-col gap-2 min-w-0">
+                        <a class="social-link" href="https://github.com/juanda137" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-4 h-4 shrink-0"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a class="social-link" href="https://www.linkedin.com/in/juan-david-benavides" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-4 h-4 shrink-0"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -118,9 +130,9 @@
                     <span class="material-symbols-outlined text-current">school</span>
                     <span data-key="nav_academy"></span>
                 </a>
-                <a class="nav-btn flex items-center gap-3 font-label-sm text-label-sm uppercase text-on-surface-variant p-2 w-full hover:bg-surface-variant hover:text-primary-fixed-dim transition-all duration-75 clip-corner border-l-4 border-transparent hover:border-outline-variant cursor-pointer" data-target="view-contact">
-                    <span class="material-symbols-outlined text-current">connect_without_contact</span>
-                    <span data-key="nav_contact"></span>
+                <a class="nav-btn flex items-center gap-3 font-label-sm text-label-sm uppercase text-on-surface-variant p-2 w-full hover:bg-surface-variant hover:text-primary-fixed-dim transition-all duration-75 clip-corner border-l-4 border-transparent hover:border-outline-variant cursor-pointer" data-target="view-chat">
+                    <span class="material-symbols-outlined text-current">smart_toy</span>
+                    <span data-key="nav_chat"></span>
                 </a>
             </nav>
 
@@ -165,22 +177,12 @@
                 </div>
             </div>
 
-            <div class="mt-auto px-4 border-t border-outline-variant pt-4 flex gap-4">
-                <a class="flex items-center gap-2 font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary-fixed-dim" href="https://github.com/juanda137" target="_blank" rel="noopener noreferrer">
-                    <span class="material-symbols-outlined text-[16px]">code</span>
-                    GITHUB
-                </a>
-                <a class="flex items-center gap-2 font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary-fixed-dim" href="https://www.linkedin.com/in/juan-david-benavides" target="_blank" rel="noopener noreferrer">
-                    <span class="material-symbols-outlined text-[16px]">hub</span>
-                    LINKEDIN
-                </a>
-            </div>
         </aside>
 
         <!-- CENTER CONSOLE -->
         <section class="flex-1 bg-black/60 relative overflow-y-auto scroll-hidden border-r border-outline-variant p-6 flex flex-col" id="main-content">
             <div class="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_0%,rgba(var(--accent-rgb),0.02)_50%,transparent_100%)] bg-[length:100%_4px] pointer-events-none z-0"></div>
-            <div class="mb-8 border-b border-outline-variant pb-2 relative z-10 flex items-start justify-between gap-4">
+            <div id="view-header" class="mb-8 border-b border-outline-variant pb-2 relative z-10 flex items-start justify-between gap-4">
                 <div class="min-w-0">
                     <h1 class="font-headline-md text-headline-md text-primary-fixed-dim typewriter inline-block" id="view-title">&gt; INIT_SEQUENCE_COMPLETE</h1>
                     <p class="font-code-snippet text-code-snippet text-on-surface-variant mt-2" id="view-subtitle"></p>
@@ -203,6 +205,9 @@
                     <div class="mt-4 flex flex-wrap items-center gap-4 font-code-snippet text-xs text-on-surface-variant">
                         <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">location_on</span><span data-key="hero_location"></span></span>
                         <a class="flex items-center gap-1 hover:text-primary-fixed-dim" href="mailto:juanda.benavidesf@gmail.com"><span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">mail</span>juanda.benavidesf@gmail.com</a>
+                        <!-- On mobile the sidebar is hidden: surface the social links here -->
+                        <a class="md:hidden flex items-center gap-1 hover:text-primary-fixed-dim" href="https://github.com/juanda137" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">code</span>GitHub</a>
+                        <a class="md:hidden flex items-center gap-1 hover:text-primary-fixed-dim" href="https://www.linkedin.com/in/juan-david-benavides" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">work</span>LinkedIn</a>
                     </div>
                 </div>
 
@@ -528,38 +533,76 @@
                 </div>
             </div>
 
-            <!-- CONTACT VIEW -->
-            <div class="view-content relative z-10 flex-1" id="view-contact">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div>
-                        <h2 class="font-label-sm text-label-sm uppercase text-primary-fixed-dim mb-4 border-b border-outline-variant pb-2" data-key="contact_links_title"></h2>
-                        <div class="space-y-3 font-code-snippet text-sm">
-                            <a class="flex items-center gap-3 p-3 border border-outline-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim bg-[#0a0a0a] transition-colors clip-corner text-on-surface-variant" href="https://github.com/juanda137" target="_blank" rel="noopener noreferrer">
-                                <span class="material-symbols-outlined">code</span><span data-key="contact_github"></span>
-                            </a>
-                            <a class="flex items-center gap-3 p-3 border border-outline-variant hover:border-secondary-fixed-dim hover:text-secondary-fixed-dim bg-[#0a0a0a] transition-colors clip-corner text-on-surface-variant" href="https://www.linkedin.com/in/juan-david-benavides" target="_blank" rel="noopener noreferrer">
-                                <span class="material-symbols-outlined">work</span><span data-key="contact_linkedin"></span>
-                            </a>
-                            <a class="flex items-center gap-3 p-3 border border-outline-variant hover:border-tertiary-fixed-dim hover:text-tertiary-fixed-dim bg-[#0a0a0a] transition-colors clip-corner text-on-surface-variant" href="mailto:juanda.benavidesf@gmail.com">
-                                <span class="material-symbols-outlined">mail</span><span data-key="contact_email"></span>
-                            </a>
+            <!-- CHAT VIEW (CV agent · RAG over my CV, backend in /api/chat) -->
+            <div class="view-content relative z-10 flex-1" id="view-chat">
+                <div id="chat-scroll" class="flex-1 min-h-0 overflow-y-auto scroll-thin pr-1">
+                    <!-- Intro: hidden once the conversation starts -->
+                    <div id="chat-intro" class="border border-outline-variant bg-[#0a0a0a] clip-corner p-4 sm:p-6 mb-4">
+                        <div class="inline-flex items-center gap-2 mb-3 border border-primary-fixed-dim text-primary-fixed-dim px-2 py-0.5 font-label-sm text-[10px] uppercase tracking-widest clip-corner">
+                            <span class="chat-dot" aria-hidden="true"></span>RAG · CV_ONLY
                         </div>
+                        <h2 class="font-headline-md text-lg sm:text-xl text-primary-fixed-dim mb-2" data-key="chat_welcome_title"></h2>
+                        <p class="font-code-snippet text-sm text-inverse-surface leading-relaxed" data-key="chat_welcome_body"></p>
+                        <p class="font-code-snippet text-xs text-on-surface-variant mt-2" data-key="chat_welcome_hint"></p>
+                        <div class="mt-4 flex flex-wrap items-center gap-2 font-code-snippet text-xs">
+                            <span class="flex items-center gap-1 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-[16px]">download</span><span data-key="chat_download_cv"></span>
+                            </span>
+                            <a class="chat-pill" href="./cv/HDV_Juan_David_Benavides_AI_Engineer_ES.pdf" download>ES</a>
+                            <a class="chat-pill" href="./cv/CV_Juan_David_Benavides_AI_Engineer_EN.pdf" download>EN</a>
+                        </div>
+                        <details class="chat-how mt-4 border-t border-outline-variant/50 pt-3">
+                            <summary class="font-label-sm text-label-sm uppercase text-secondary-fixed-dim cursor-pointer select-none" data-key="chat_how_title"></summary>
+                            <ol class="mt-3 space-y-2 font-code-snippet text-xs text-on-surface-variant">
+                                <li class="flex gap-2"><span class="text-primary-fixed-dim shrink-0">01</span><span data-key="chat_how_1"></span></li>
+                                <li class="flex gap-2"><span class="text-primary-fixed-dim shrink-0">02</span><span data-key="chat_how_2"></span></li>
+                                <li class="flex gap-2"><span class="text-primary-fixed-dim shrink-0">03</span><span data-key="chat_how_3"></span></li>
+                                <li class="flex gap-2"><span class="text-primary-fixed-dim shrink-0">04</span><span data-key="chat_how_4"></span></li>
+                                <li class="flex gap-2"><span class="text-primary-fixed-dim shrink-0">05</span><span data-key="chat_how_5"></span></li>
+                            </ol>
+                        </details>
                     </div>
-                    <div>
-                        <h2 class="font-label-sm text-label-sm uppercase text-primary-fixed-dim mb-4 border-b border-outline-variant pb-2" data-key="contact_form_title"></h2>
-                        <form class="space-y-4" id="contact-form" action="mailto:juanda.benavidesf@gmail.com" method="post" enctype="text/plain">
-                            <input class="w-full bg-[#0a0a0a] border border-outline-variant focus:border-primary-fixed-dim text-inverse-surface font-code-snippet text-xs p-3 outline-none focus:ring-0 clip-corner" data-key-placeholder="form_name_placeholder" name="sender" type="text" required />
-                            <textarea class="w-full bg-[#0a0a0a] border border-outline-variant focus:border-primary-fixed-dim text-inverse-surface font-code-snippet text-xs p-3 outline-none focus:ring-0 clip-corner resize-none" data-key-placeholder="form_msg_placeholder" name="payload" rows="4" required></textarea>
-                            <button class="w-full bg-[rgba(var(--accent-rgb),0.1)] border border-primary-fixed-dim text-primary-fixed-dim font-label-sm py-3 uppercase tracking-widest clip-corner hover:bg-primary-fixed-dim hover:text-black transition-colors" type="submit" data-key="form_submit"></button>
-                        </form>
+                    <ol id="chat-log" class="space-y-5"></ol>
+                    <div id="chat-status" class="sr-only" aria-live="polite"></div>
+                </div>
+
+                <!-- Composer -->
+                <div class="shrink-0 pt-3 mt-3 border-t border-outline-variant">
+                    <div id="chat-chips" class="no-swipe flex gap-2 overflow-x-auto scroll-hidden pb-2 mb-1">
+                        <button type="button" class="chat-chip" data-key="chat_chip_1"></button>
+                        <button type="button" class="chat-chip" data-key="chat_chip_2"></button>
+                        <button type="button" class="chat-chip" data-key="chat_chip_3"></button>
+                        <button type="button" class="chat-chip" data-key="chat_chip_4"></button>
+                    </div>
+                    <form id="chat-form" class="flex items-end gap-1 sm:gap-2 border border-outline-variant bg-black focus-within:border-primary-fixed-dim clip-corner p-1.5 sm:p-2 transition-colors" autocomplete="off">
+                        <button type="button" id="chat-new" class="chat-icon-btn hidden" data-key-aria="chat_new">
+                            <span class="material-symbols-outlined text-[20px]">restart_alt</span>
+                        </button>
+                        <span class="hidden sm:inline self-center pl-1 text-primary-fixed-dim font-code-snippet text-sm" aria-hidden="true">&gt;</span>
+                        <textarea id="chat-input" rows="1" maxlength="500" class="no-swipe flex-1 min-w-0 resize-none bg-transparent border-0 outline-none focus:ring-0 focus:outline-none text-inverse-surface font-code-snippet text-sm leading-6 placeholder:text-on-surface-variant/60 caret-primary-fixed-dim px-1 py-1.5 max-h-32" data-key-placeholder="chat_placeholder" data-key-aria="chat_placeholder"></textarea>
+                        <button type="submit" id="chat-send" class="chat-send-btn" data-key-aria="chat_send" disabled>
+                            <span class="material-symbols-outlined text-[20px]">arrow_upward</span>
+                        </button>
+                        <button type="button" id="chat-stop" class="chat-send-btn hidden" data-key-aria="chat_stop">
+                            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">stop</span>
+                        </button>
+                    </form>
+                    <div class="flex items-start justify-between gap-3 mt-2 font-code-snippet text-[10px] leading-snug text-on-surface-variant/70">
+                        <p data-key="chat_footer"></p>
+                        <span id="chat-counter" class="shrink-0 hidden"></span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- RIGHT INSPECTOR -->
-        <aside class="hidden xl:flex flex-col h-full py-panel-margin bg-surface-container-low w-1/4 shrink-0 overflow-y-auto scroll-hidden px-4">
-            <div class="font-label-sm text-label-sm uppercase text-primary-fixed-dim mb-4 border-b border-outline-variant pb-2" data-key="inspector_title"></div>
+        <aside id="right-inspector" class="hidden xl:flex flex-col h-full py-panel-margin bg-surface-container-low w-1/4 shrink-0 overflow-y-auto scroll-hidden px-4">
+            <div class="flex items-center justify-between gap-2 mb-4 border-b border-outline-variant pb-2">
+                <div class="font-label-sm text-label-sm uppercase text-primary-fixed-dim" data-key="inspector_title"></div>
+                <button type="button" id="inspector-hide" class="inspector-toggle" data-key-aria="inspector_hide">
+                    <span class="material-symbols-outlined text-[18px]">right_panel_close</span>
+                </button>
+            </div>
 
             <div class="space-y-4 mb-8">
                 <div class="border border-outline-variant p-2 clip-corner">
@@ -581,6 +624,12 @@
                 <div class="font-code-snippet text-xs text-on-surface-variant space-y-2 overflow-y-auto flex-1 scroll-hidden" id="realtime-logs"></div>
             </div>
         </aside>
+
+        <!-- Collapsed inspector rail (desktop only): click to show the panel again -->
+        <button type="button" id="inspector-rail" data-key-aria="inspector_show">
+            <span class="material-symbols-outlined text-[18px]">right_panel_open</span>
+            <span class="inspector-rail-label" data-key="inspector_title"></span>
+        </button>
     </main>
 
     <!-- BOTTOM TERMINAL / MOBILE NAV -->
@@ -607,9 +656,9 @@
                 <span class="material-symbols-outlined">school</span>
                 <span class="font-code-snippet text-[10px] mt-1 uppercase w-full text-center truncate" data-key="nav_academy_short"></span>
             </a>
-            <a class="nav-btn flex flex-col items-center justify-center text-primary-fixed-dim p-1 opacity-70 border-t-2 border-transparent" data-target="view-contact">
-                <span class="material-symbols-outlined">connect_without_contact</span>
-                <span class="font-code-snippet text-[10px] mt-1 uppercase w-full text-center truncate" data-key="nav_contact"></span>
+            <a class="nav-btn flex flex-col items-center justify-center text-primary-fixed-dim p-1 opacity-70 border-t-2 border-transparent" data-target="view-chat">
+                <span class="material-symbols-outlined">smart_toy</span>
+                <span class="font-code-snippet text-[10px] mt-1 uppercase w-full text-center truncate" data-key="nav_chat_short"></span>
             </a>
         </nav>
     </footer>
@@ -643,5 +692,6 @@
     </div>
 
     <script src="./script/main.js"></script>
+    <script src="./script/chat.js"></script>
 </body>
 </html>

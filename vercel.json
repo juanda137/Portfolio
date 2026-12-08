@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "cleanUrls": false,
+  "functions": {
+    "api/chat.ts": {
+      "includeFiles": "data/cv-embeddings.json",
+      "maxDuration": 30
+    }
+  }
+}

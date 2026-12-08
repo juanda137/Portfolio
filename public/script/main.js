@@ -18,6 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
             vital_ai: "AI ENGINEERING (LLM/RAG)",
             vital_data: "DATA (PostgreSQL/SQL)",
             inspector_title: "Sys_Inspector",
+            inspector_hide: "Hide panel",
+            inspector_show: "Show panel",
             stat_projects: "Projects_Logged",
             stat_certs: "Certs_Unlocked",
             stat_languages: "Languages",
@@ -157,6 +159,8 @@ document.addEventListener('DOMContentLoaded', () => {
             vital_ai: "AI ENGINEERING (LLM/RAG)",
             vital_data: "DATOS (PostgreSQL/SQL)",
             inspector_title: "Inspector_Sis",
+            inspector_hide: "Ocultar panel",
+            inspector_show: "Mostrar panel",
             stat_projects: "Proyectos",
             stat_certs: "Certificados",
             stat_languages: "Idiomas",
@@ -689,6 +693,18 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (e.key === 'Escape' && isFsOpen()) closeTerminal();
     });
+
+    // ===== collapsible right inspector (desktop) =====
+    const setInspectorCollapsed = (collapsed, log = true) => {
+        document.body.classList.toggle('inspector-collapsed', collapsed);
+        localStorage.setItem('inspectorCollapsed', collapsed ? '1' : '0');
+        if (log) addSystemLog(collapsed ? 'Inspector panel hidden.' : 'Inspector panel restored.', 'ok');
+    };
+    setInspectorCollapsed(localStorage.getItem('inspectorCollapsed') === '1', false);
+    const inspectorHideBtn = document.getElementById('inspector-hide');
+    const inspectorRail = document.getElementById('inspector-rail');
+    if (inspectorHideBtn) inspectorHideBtn.addEventListener('click', () => setInspectorCollapsed(true));
+    if (inspectorRail) inspectorRail.addEventListener('click', () => setInspectorCollapsed(false));
 
     // ===== mobile swipe navigation (swipe left/right to change view) =====
     const swipeViews = ['view-overview', 'view-experience', 'view-education', 'view-chat'];

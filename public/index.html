@@ -596,8 +596,13 @@
         </section>
 
         <!-- RIGHT INSPECTOR -->
-        <aside class="hidden xl:flex flex-col h-full py-panel-margin bg-surface-container-low w-1/4 shrink-0 overflow-y-auto scroll-hidden px-4">
-            <div class="font-label-sm text-label-sm uppercase text-primary-fixed-dim mb-4 border-b border-outline-variant pb-2" data-key="inspector_title"></div>
+        <aside id="right-inspector" class="hidden xl:flex flex-col h-full py-panel-margin bg-surface-container-low w-1/4 shrink-0 overflow-y-auto scroll-hidden px-4">
+            <div class="flex items-center justify-between gap-2 mb-4 border-b border-outline-variant pb-2">
+                <div class="font-label-sm text-label-sm uppercase text-primary-fixed-dim" data-key="inspector_title"></div>
+                <button type="button" id="inspector-hide" class="inspector-toggle" data-key-aria="inspector_hide">
+                    <span class="material-symbols-outlined text-[18px]">right_panel_close</span>
+                </button>
+            </div>
 
             <div class="space-y-4 mb-8">
                 <div class="border border-outline-variant p-2 clip-corner">
@@ -619,6 +624,12 @@
                 <div class="font-code-snippet text-xs text-on-surface-variant space-y-2 overflow-y-auto flex-1 scroll-hidden" id="realtime-logs"></div>
             </div>
         </aside>
+
+        <!-- Collapsed inspector rail (desktop only): click to show the panel again -->
+        <button type="button" id="inspector-rail" data-key-aria="inspector_show">
+            <span class="material-symbols-outlined text-[18px]">right_panel_open</span>
+            <span class="inspector-rail-label" data-key="inspector_title"></span>
+        </button>
     </main>
 
     <!-- BOTTOM TERMINAL / MOBILE NAV -->

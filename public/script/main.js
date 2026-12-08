@@ -6,7 +6,8 @@ document.addEventListener('DOMContentLoaded', () => {
             nav_overview: "Overview",
             nav_logs: "Project_Logs",
             nav_academy: "Academy_Data",
-            nav_contact: "Contact",
+            nav_chat: "Chat_With_Me",
+            nav_chat_short: "Chat",
             nav_logs_short: "Projects",
             nav_academy_short: "Education",
             latest_log_title: "Latest Log",
@@ -29,8 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
             subtitle_experience: "Executing timeline data retrieval...",
             title_education: "> ACADEMY_DATA.BIN",
             subtitle_education: "Decrypting academic records...",
-            title_contact: "> COMM_LINK.SH",
-            subtitle_contact: "Establishing secure communication protocols...",
+            title_chat: "> CHAT_WITH_ME.EXE",
+            subtitle_chat: "Neural link established. Ask my AI agent anything about my profile.",
             // --- Profile / hero ---
             name: "Juan David Benavides",
             hero_title: "AI Engineer | Full Stack Developer",
@@ -111,23 +112,41 @@ document.addEventListener('DOMContentLoaded', () => {
             languages_title: "Languages",
             lang_english: "English — Advanced (C1)",
             lang_spanish: "Spanish — Native",
-            // --- Contact (Comm_Link) ---
-            contact_links_title: "Network Link Terminal",
-            contact_form_title: "Transmission Port",
-            contact_github: "GITHUB_REPO",
-            contact_linkedin: "LINKEDIN_PROFILE",
-            contact_email: "SECURE_EMAIL",
-            form_name_placeholder: "SENDER_ID",
-            form_msg_placeholder: "PAYLOAD_DATA...",
-            form_submit: "Send Transmission",
-            form_sent: "TRANSMISSION SENT — I'll reply soon."
+            // --- Chat with me (CV agent) ---
+            chat_welcome_title: "Ask me about my profile",
+            chat_welcome_body: "I'm an AI agent that answers <strong>only</strong> from my CV: experience, projects, tech stack, education and fit for your role. If something isn't in the CV, I'll say so.",
+            chat_welcome_hint: "Tip: paste a job description and ask whether I'm a fit.",
+            chat_download_cv: "Download CV",
+            chat_how_title: "How this agent works",
+            chat_how_1: "Your question passes a per-IP rate limit and a 500-character cap.",
+            chat_how_2: "In parallel, OpenAI's Moderation API screens it while the query is embedded with text-embedding-3-small.",
+            chat_how_3: "Cosine similarity picks the top-4 chunks of my CV (static JSON index, no vector DB).",
+            chat_how_4: "The LLM answers by streaming, using only those chunks: zero hallucinations, profile-only scope.",
+            chat_how_5: "Guardrails: sanitized history, prompt-injection defense and bounded cost per request.",
+            chat_chip_1: "What's your main AI and backend stack?",
+            chat_chip_2: "Tell me about your most complex projects",
+            chat_chip_3: "What work experience do you have?",
+            chat_chip_4: "Why should we hire you?",
+            chat_placeholder: "Ask a question about my profile…",
+            chat_send: "Send",
+            chat_stop: "Stop",
+            chat_new: "New chat",
+            chat_retry: "Retry",
+            chat_searching: "Searching my CV",
+            chat_sources: "CV_SOURCES",
+            chat_agent_label: "JDB-AI // RESPONSE",
+            chat_notice_label: "JDB-AI // SYSTEM_NOTICE",
+            chat_error: "I couldn't connect right now. Check your connection and try again.",
+            chat_stopped: "[response interrupted]",
+            chat_footer: "AI-generated answers based on my CV. Verify details in the original document."
         },
         es: {
             ui_status_line: "ESTADO: EN LÍNEA · DISPONIBLE",
             nav_overview: "General",
             nav_logs: "Registro_Proyectos",
             nav_academy: "Datos_Academia",
-            nav_contact: "Contacto",
+            nav_chat: "Chatea_Conmigo",
+            nav_chat_short: "Chat",
             nav_logs_short: "Proyectos",
             nav_academy_short: "Estudios",
             latest_log_title: "Última Experiencia",
@@ -149,8 +168,8 @@ document.addEventListener('DOMContentLoaded', () => {
             subtitle_experience: "Recuperando datos de la línea de tiempo...",
             title_education: "> DATOS_ACADEMIA.BIN",
             subtitle_education: "Descifrando registros académicos...",
-            title_contact: "> ENLACE_COM.SH",
-            subtitle_contact: "Estableciendo protocolos de comunicación segura...",
+            title_chat: "> CHATEA_CONMIGO.EXE",
+            subtitle_chat: "Enlace neuronal establecido. Pregúntale a mi agente de IA sobre mi perfil.",
             name: "Juan David Benavides",
             hero_title: "AI Engineer | Desarrollador Full Stack",
             hero_subtitle: "AI Engineer y Desarrollador Full Stack enfocado en construir sistemas con LLMs orientados a producción: pipelines RAG, arquitecturas multiagente, procesamiento multimodal de documentos y evaluación y observabilidad de IA. Formado en AI Engineering en SoyHenry, donde desarrollé cuatro proyectos de punta a punta con Python, LangChain, las APIs de OpenAI y Gemini, ChromaDB, Pydantic y Langfuse — cada uno con contratos JSON validados, suites de tests offline y medición de tokens y costos.",
@@ -227,15 +246,33 @@ document.addEventListener('DOMContentLoaded', () => {
             languages_title: "Idiomas",
             lang_english: "Inglés — Avanzado (C1)",
             lang_spanish: "Español — Nativo",
-            contact_links_title: "Terminal de Enlace de Red",
-            contact_form_title: "Puerto de Transmisión",
-            contact_github: "REPO_GITHUB",
-            contact_linkedin: "PERFIL_LINKEDIN",
-            contact_email: "EMAIL_SEGURO",
-            form_name_placeholder: "ID_REMITENTE",
-            form_msg_placeholder: "DATOS_MENSAJE...",
-            form_submit: "Enviar Transmisión",
-            form_sent: "TRANSMISIÓN ENVIADA — responderé pronto."
+            // --- Chatea conmigo (agente del CV) ---
+            chat_welcome_title: "Pregúntame sobre mi perfil",
+            chat_welcome_body: "Soy un agente de IA que responde <strong>solo</strong> con la información de mi CV: experiencia, proyectos, stack, educación y encaje con tu vacante. Si algo no está en el CV, te lo diré.",
+            chat_welcome_hint: "Tip: pega la descripción de una vacante y pregunta si encajo.",
+            chat_download_cv: "Descargar CV",
+            chat_how_title: "Cómo funciona este agente",
+            chat_how_1: "Tu pregunta pasa por un rate limit por IP y un límite de 500 caracteres.",
+            chat_how_2: "En paralelo, la Moderation API de OpenAI la revisa mientras se embebe con text-embedding-3-small.",
+            chat_how_3: "La similitud coseno elige los 4 fragmentos más relevantes de mi CV (índice JSON estático, sin base vectorial).",
+            chat_how_4: "El LLM responde en streaming usando solo esos fragmentos: cero alucinaciones, alcance limitado a mi perfil.",
+            chat_how_5: "Guardrails: historial saneado, defensa ante prompt injection y costo acotado por petición.",
+            chat_chip_1: "¿Cuál es tu stack principal en IA y Backend?",
+            chat_chip_2: "Cuéntame sobre tus proyectos más complejos",
+            chat_chip_3: "¿Qué experiencia laboral tienes?",
+            chat_chip_4: "¿Por qué contratarte?",
+            chat_placeholder: "Escribe tu pregunta sobre mi perfil…",
+            chat_send: "Enviar",
+            chat_stop: "Detener",
+            chat_new: "Nueva conversación",
+            chat_retry: "Reintentar",
+            chat_searching: "Buscando en mi CV",
+            chat_sources: "FUENTES_CV",
+            chat_agent_label: "JDB-AI // RESPUESTA",
+            chat_notice_label: "JDB-AI // AVISO_SISTEMA",
+            chat_error: "No pude conectarme en este momento. Revisa tu conexión e intenta de nuevo.",
+            chat_stopped: "[respuesta interrumpida]",
+            chat_footer: "Respuestas generadas por IA a partir de mi CV. Verifica los detalles en el documento original."
         }
     };
 
@@ -254,6 +291,10 @@ document.addEventListener('DOMContentLoaded', () => {
             const text = dict[el.getAttribute('data-key-placeholder')];
             if (text !== undefined) el.setAttribute('placeholder', text);
         });
+        document.querySelectorAll('[data-key-aria]').forEach(el => {
+            const text = dict[el.getAttribute('data-key-aria')];
+            if (text !== undefined) { el.setAttribute('aria-label', text); el.setAttribute('title', text); }
+        });
         document.documentElement.lang = lang;
         const label = lang === 'en' ? 'EN » ES' : 'ES » EN';
         const langLabelEl = document.getElementById('lang-toggle-label');
@@ -264,6 +305,12 @@ document.addEventListener('DOMContentLoaded', () => {
         currentLang = lang;
         // Refresh the active view's typewriter title/subtitle in the new language.
         refreshViewHeader(getActiveViewId());
+        document.dispatchEvent(new CustomEvent('jdb:langchange', { detail: { lang } }));
+    };
+    // Shared with script/chat.js
+    window.JDB = {
+        t: (key) => translations[currentLang][key] ?? translations.en[key] ?? key,
+        lang: () => currentLang,
     };
 
     const toggleLang = () => setLanguage(currentLang === 'en' ? 'es' : 'en');
@@ -297,9 +344,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const idleNavClasses = "nav-btn flex items-center gap-3 font-label-sm text-label-sm uppercase text-on-surface-variant p-2 w-full hover:bg-surface-variant hover:text-primary-fixed-dim transition-all duration-75 clip-corner border-l-4 border-transparent hover:border-outline-variant cursor-pointer";
 
     const switchView = (viewId, updateHash = true) => {
+        if (viewId === 'view-contact') viewId = 'view-chat'; // old #contact links
         if (!document.getElementById(viewId)) viewId = 'view-overview';
 
         views.forEach(v => v.classList.toggle('active', v.id === viewId));
+        // The chat view manages its own scroll (message log + pinned composer).
+        document.getElementById('main-content').classList.toggle('chat-mode', viewId === 'view-chat');
 
         // Desktop sidebar nav styling (the mobile nav keeps its grid classes).
         document.querySelectorAll('#nav-menu .nav-btn').forEach(btn => {
@@ -324,6 +374,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('main-content').scrollTop = 0;
         if (updateHash) history.replaceState(null, '', '#' + viewId.replace('view-', ''));
         if (window.addSystemLog) window.addSystemLog('Switched view to ' + viewId.replace('view-', '').toUpperCase());
+        document.dispatchEvent(new CustomEvent('jdb:viewchange', { detail: { viewId } }));
     };
     window.switchView = switchView;
 
@@ -337,7 +388,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ===== boot =====
     setLanguage(currentLang);
     const initialView = location.hash ? 'view-' + location.hash.slice(1) : 'view-overview';
-    switchView(document.getElementById(initialView) ? initialView : 'view-overview', false);
+    switchView(initialView, false);
     window.addEventListener('hashchange', () => {
         switchView('view-' + location.hash.slice(1), false);
     });
@@ -402,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
         home: 'view-overview', overview: 'view-overview',
         experience: 'view-experience', logs: 'view-experience', projects: 'view-experience',
         education: 'view-education', academy: 'view-education',
-        contact: 'view-contact'
+        chat: 'view-chat', contact: 'view-chat', agent: 'view-chat'
     };
 
     // Full-screen terminal
@@ -525,13 +576,20 @@ document.addEventListener('DOMContentLoaded', () => {
         if (cmd === '') return;
         addSystemLog('> ' + value);
 
+        if (cmd === 'ask' || cmd.startsWith('ask ')) {
+            const question = value.slice(3).trim();
+            goView('view-chat');
+            if (question && window.JDBChat) window.JDBChat.ask(question);
+            else addSystemLog("Usage: ask <question>  e.g. ask what's your AI stack?", 'ok');
+            return;
+        }
         if (cmd.startsWith('echo ')) { addSystemLog(value.slice(5)); return; }
         if (cmd.startsWith('sudo')) { addSystemLog('[sudo] password for guest: ********  ->  permission denied. Nice try. 😏', 'error'); return; }
         if (cmd.startsWith('rm -rf')) { addSystemLog('Formatting /dev/portfolio... PSYCH. 😅 This site is bulletproof.', 'error'); return; }
 
         switch (cmd) {
             case 'help':
-                addSystemLog('COMMANDS: overview, experience, education, contact, lang, color, clear, github, linkedin, whoami, ls, date, hireme, coffee, glitch, matrix, exit, help');
+                addSystemLog('COMMANDS: overview, experience, education, chat, ask <question>, cv, lang, color, clear, github, linkedin, whoami, ls, date, hireme, coffee, glitch, matrix, exit, help');
                 addSystemLog('psst... a few hidden ones are out there too. 🤫', 'ok');
                 break;
             case 'clear':
@@ -554,7 +612,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 addSystemLog('guest@JDB-OS — operated by Juan David Benavides · AI Engineer | Full Stack Developer.', 'ok');
                 break;
             case 'ls':
-                addSystemLog('drwxr-xr-x  overview/  experience/  education/  contact/  secrets/');
+                addSystemLog('drwxr-xr-x  overview/  experience/  education/  chat/  secrets/');
                 break;
             case 'secrets':
             case 'cd secrets':
@@ -569,13 +627,15 @@ document.addEventListener('DOMContentLoaded', () => {
             case 'hire':
             case 'hireme':
             case 'hire me':
-                addSystemLog('Excellent decision. Routing you to the contact protocol...', 'ok');
-                goView('view-contact');
+                addSystemLog('Excellent decision. Routing you to my AI agent — ask it anything...', 'ok');
+                goView('view-chat');
                 break;
             case 'cv':
             case 'resume':
-                addSystemLog("CV uplink pending — ping me via 'contact' for now.", 'ok');
-                goView('view-contact');
+                addSystemLog('Opening CV (' + currentLang.toUpperCase() + ')...', 'ok');
+                window.open(currentLang === 'es'
+                    ? './cv/HDV_Juan_David_Benavides_AI_Engineer_ES.pdf'
+                    : './cv/CV_Juan_David_Benavides_AI_Engineer_EN.pdf', '_blank');
                 break;
             case 'glitch':
                 if (isFsOpen()) closeTerminal();
@@ -631,7 +691,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ===== mobile swipe navigation (swipe left/right to change view) =====
-    const swipeViews = ['view-overview', 'view-experience', 'view-education', 'view-contact'];
+    const swipeViews = ['view-overview', 'view-experience', 'view-education', 'view-chat'];
     const swipeSurface = document.getElementById('main-content');
     const swipeHint = document.getElementById('swipe-hint');
     let touchX = 0, touchY = 0, touchT = 0;
@@ -649,13 +709,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (swipeSurface) {
+        let swipeBlocked = false;
         swipeSurface.addEventListener('touchstart', (e) => {
             dismissSwipeHint();
+            // Horizontal scrollers (chat suggestion chips) and text inputs keep their own gestures.
+            swipeBlocked = !!(e.target.closest && e.target.closest('.no-swipe'));
             const t = e.changedTouches[0];
             touchX = t.clientX; touchY = t.clientY; touchT = Date.now();
         }, { passive: true });
         swipeSurface.addEventListener('touchend', (e) => {
-            if (colorMenuActive || isFsOpen()) return;
+            if (swipeBlocked || colorMenuActive || isFsOpen()) return;
             const t = e.changedTouches[0];
             const dx = t.clientX - touchX;
             const dy = t.clientY - touchY;
@@ -667,15 +730,6 @@ document.addEventListener('DOMContentLoaded', () => {
             if (dx < 0 && i < swipeViews.length - 1) switchView(swipeViews[i + 1]);
             else if (dx > 0 && i > 0) switchView(swipeViews[i - 1]);
         }, { passive: true });
-    }
-
-    // ===== contact form =====
-    const contactForm = document.getElementById('contact-form');
-    if (contactForm) {
-        contactForm.addEventListener('submit', () => {
-            // The mailto action opens the user's mail client; log a confirmation too.
-            addSystemLog(translations[currentLang].form_sent, 'ok');
-        });
     }
 
     // ===== boot / intro screen =====

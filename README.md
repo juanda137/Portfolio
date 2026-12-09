@@ -1,5 +1,12 @@
 # JDB-OS · Portfolio + agente de CV
 
+> ## 🚀 El portafolio ahora vive en Vercel
+> **👉 [portfolio-juan-david-benavides.vercel.app](https://portfolio-juan-david-benavides.vercel.app/)**
+>
+> Si llegaste desde el enlace anterior (GitHub Pages), esta página es solo el README del repositorio: el sitio, con el agente de IA que responde preguntas sobre mi CV, está en el link de arriba.
+>
+> *The portfolio has moved to Vercel: **[portfolio-juan-david-benavides.vercel.app](https://portfolio-juan-david-benavides.vercel.app/)** — if you came from the old GitHub Pages link, you are looking at the repository README.*
+
 Portafolio estático (HTML + Tailwind CDN + JS vanilla) con un **agente de IA que responde preguntas sobre mi perfil usando solo mi CV** (RAG). Se despliega en **Vercel**: el sitio se sirve como estático desde `public/` y el agente corre como función serverless en `api/chat.ts`.
 
 ```
